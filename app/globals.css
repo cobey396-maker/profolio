@@ -1,0 +1,8 @@
+@import "tailwindcss";
+@import "./design.css";
+
+@layer base {
+  ul {
+    list-style: disc;
+  }
+}
